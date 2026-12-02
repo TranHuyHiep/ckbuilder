@@ -1,0 +1,155 @@
+## Demo wallet in headless Chromium, testnet, wallet funded from the faucet (10000 CKB)
+## Run 1: five scenarios, every one cancelled
+address: ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsqfw5gkmlwel57mvec4zfgd5ux5jjk53y0supzha8
+balance: 10000 CKB
+
+=== normal
+{
+ "name": "normal",
+ "badge": "OK",
+ "body": "🟢 No problems found
+
+What this transaction does
+Type: CKB transfer
+You pay 70.0000928 CKB in total, of which 0.0000928 CKB is the network fee.
+→ ckt1qzda…m24ry7 gets +70 CKB
+
+Contracts
+• lock 0x9bd7…cce8: Secp256k1Blake160 (official), code is fixed
+
+Facts computed from chain data, not advice. Your wallet signs; this tool never sees keys."
+}
+
+=== after cancel
+{
+ "name": "after cancel",
+ "log": "Cancelled. Nothing was signed and nothing was sent."
+}
+
+=== new_address
+{
+ "name": "new_address",
+ "badge": "WARN",
+ "body": "🟡 Review before signing
+
+What this transaction does
+Type: CKB transfer
+You pay 100.0000928 CKB in total, of which 0.0000928 CKB is the network fee.
+→ ckt1qzda…x8qrgd gets +100 CKB
+
+Contracts
+• lock 0x9bd7…cce8: Secp256k1Blake160 (official), code is fixed
+
+Findings
+🟡 100 CKB goes to ckt1qzda0c…x8qrgd, which has no transaction history on chain. Check the address: a typo would lose the funds.
+
+Facts computed from chain data, not advice. Your wallet signs; this tool never sees keys."
+}
+
+=== burned
+{
+ "name": "burned",
+ "badge": "DANGER",
+ "body": "🔴 Do not sign unless you understand the red items
+
+What this transaction does
+Type: CKB transfer
+You pay 70.0000928 CKB in total, of which 0.0000928 CKB is the network fee.
+→ ckt1qzda…6f4m0q gets +70 CKB
+
+Contracts
+• lock 0x9bd7…cce8: Secp256k1Blake160 (official), code is fixed
+
+Findings
+🔴 70 CKB goes to a burned lock; it can never be spent.
+
+Facts computed from chain data, not advice. Your wallet signs; this tool never sees keys."
+}
+
+=== high_fee
+{
+ "name": "high_fee",
+ "badge": "WARN",
+ "body": "🟡 Review before signing
+
+What this transaction does
+Type: CKB transfer
+You pay 70.0232 CKB in total, of which 0.0232 CKB is the network fee.
+→ ckt1qzda…m24ry7 gets +70 CKB
+
+Contracts
+• lock 0x9bd7…cce8: Secp256k1Blake160 (official), code is fixed
+
+Findings
+🟡 Fee is 0.0232 CKB, higher than usual.
+
+Facts computed from chain data, not advice. Your wallet signs; this tool never sees keys."
+}
+
+=== new_address_vi
+{
+ "name": "new_address_vi",
+ "badge": "WARN",
+ "body": "🟡 Hãy xem kỹ trước khi ký
+
+Giao dịch này làm gì
+Loại: Chuyển CKB
+Bạn trả tổng cộng 100.0000928 CKB, trong đó 0.0000928 CKB là phí mạng.
+→ ckt1qzda…y7z6c4 nhận +100 CKB
+
+Hợp đồng (script)
+• lock 0x9bd7…cce8: Secp256k1Blake160 (chính thức), code cố định
+
+Phát hiện
+🟡 100 CKB được gửi tới ckt1qzda0c…y7z6c4, địa chỉ chưa có giao dịch nào trên chuỗi. Hãy kiểm tra lại địa chỉ: gõ sai sẽ mất tiền.
+
+Dữ kiện tính từ dữ liệu on-chain, không phải lời khuyên. Ví của bạn ký; công cụ này không bao giờ thấy khóa."
+}
+
+## Transactions on chain for the demo address after the 5 cancelled runs (only the faucet deposit):
+transactions touching the demo address: 1
+  0x9ea7838776881ca3321b93932832726ecf034e4c60931edd5ff28dfeee37f975 committed
+
+## Run 2: normal payment, user clicks 'Sign and send'
+address: ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsqfw5gkmlwel57mvec4zfgd5ux5jjk53y0supzha8
+balance: 10000 CKB
+
+=== normal-sign
+{
+ "name": "normal-sign",
+ "badge": "OK",
+ "body": "🟢 No problems found
+
+What this transaction does
+Type: CKB transfer
+You pay 70.0000928 CKB in total, of which 0.0000928 CKB is the network fee.
+→ ckt1qzda…m24ry7 gets +70 CKB
+
+Contracts
+• lock 0x9bd7…cce8: Secp256k1Blake160 (official), code is fixed
+
+Facts computed from chain data, not advice. Your wallet signs; this tool never sees keys."
+}
+
+=== after sign
+{
+ "name": "after sign",
+ "log": "Signed and sent: 0x0faafc73ce286926378cc168d7fe82017771d8b998ca09cf631757bca47730a7"
+}
+
+## On chain afterwards:
+transactions touching the demo address: 2
+  0x9ea7838776881ca3321b93932832726ecf034e4c60931edd5ff28dfeee37f975 committed
+  0x0faafc73ce286926378cc168d7fe82017771d8b998ca09cf631757bca47730a7 committed
+
+## The sent transaction read back from the node with /tx <hash> <address> (same fee and same 'You pay' as before signing):
+Transaction 0x0faafc73…a47730a7
+Type: CKB transfer
+Status: committed · block 23253120 · 2026-12-02T08:37:55.965Z
+Fee: 0.0000928 CKB
+
+Your view (ckt1qzda…upzha8)
+You pay 70.0000928 CKB in total, of which 0.0000928 CKB is the network fee.
+
+Balance changes (2 parties)
+• ckt1qzda…upzha8 (Secp256k1Blake160): -70.0000928 CKB

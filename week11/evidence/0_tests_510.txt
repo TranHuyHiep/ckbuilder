@@ -1,0 +1,8 @@
+ RUN  v5.0.5 /root/ckb/ckb-analyst
+ Test Files  18 passed (18)
+      Tests  510 passed (510)
+   Start at  11:09:41
+   Duration  3.66s (import 75%, tests 17%, transform 6%, worker 1%)
+    Isolate  18 workers spawned · ~259ms startup each (spawn + environment, per file)
+             at least ~407ms faster with isolate: false — reuses workers across files instead of one per file
+TYPECHECK_OK

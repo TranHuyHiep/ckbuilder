@@ -1,0 +1,43 @@
+## Browser run (headless Chromium via playwright-core), bundle web/dist/ckb.js 507 KiB minified
+## The only page error is a 404 for /favicon.ico
+
+status: DONE
+userAgent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.0.0 Safari/537.36
+process defined in page: undefined
+---
+🔴 Do not sign unless you understand the red items
+
+What this transaction does
+Type: Token mint, Contains unrecognized scripts
+Network fee: 0.00002228 CKB
+• ckb1qpw9…crwlcr: +0 CKB
+• ckb1qzfm…x9cjwr: +0 CKB
+• ckb1qzfm…8se89r: +0 CKB
+• ckb1qzda…udafpe: -800.00002228 CKB
+• ckb1qzl5…zjr5m8: +800 CKB
+Pass your address to see this from your side.
+
+Contracts
+• lock 0x5c50…e2a8: Secp256k1Multisig (official), code is fixed
+• lock 0x93bc…1789: ⚠️ not recognized, code can be changed
+   changeable by ckb1qpw9…x54vlm
+• lock 0x9bd7…cce8: Secp256k1Blake160 (official), code is fixed
+• lock 0xbf43…febc: PWLock (official), guards an output only, code not checked
+• type 0x5e7a…cfd5: SUdt (official), code is fixed
+
+Findings
+🔴 Input 0x95ebd200…c7b6:0 is already spent, so this transaction would be rejected.
+🔴 Input 0x95ebd200…c7b6:1 is already spent, so this transaction would be rejected.
+🔴 Input 0x95ebd200…c7b6:2 is already spent, so this transaction would be rejected.
+🔴 Input 0x95ebd200…c7b6:3 is already spent, so this transaction would be rejected.
+🔴 Unrecognized lock script 0x93bc7a91…691789 (type) can be replaced by ckb1qpw9q60tppt7l3j7r09qcp7lxnp3vcanvgha8pmvsa3jplykxn32sqg5hymdq8fuc08ew9wdcqfv5hwa9xe5qrqx54vlm. Its behavior may change after you sign.
+ℹ️ sudt token 0x6aba94f3…1b60e9 is minted: 93070000000000000000 raw units are created.
+ℹ️ sudt token 0xf285b1f4…91a706 is minted: 1040700000 raw units are created.
+
+Facts computed from chain data, not advice. Your wallet signs; this tool never sees keys.
+page errors: [
+  'Failed to load resource: the server responded with a status of 404 (File not found)'
+]
+
+## Node output of the same call (explainTransaction), compared with the browser text:
+IDENTICAL (blank lines ignored)

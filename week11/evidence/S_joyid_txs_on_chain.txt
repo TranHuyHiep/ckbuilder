@@ -1,0 +1,4 @@
+0xbb855c7832 committed fee 0.0003098 | you: -70.0003098 | receivers: 70 Secp256k1Blake160
+0x4fa5c4ccc2 committed fee 0.0003098 | you: -70.0003098 | receivers: 70 Secp256k1Blake160
+0x9b8ff3348b committed fee 0.0003098 | you: -100.0003098 | receivers: 100 Secp256k1Blake160
+0x6c0d71f8bc committed fee 0.0003098 | you: -70.0003098 | receivers: 70 Secp256k1Blake160 (burned-looking)

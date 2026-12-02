@@ -1,0 +1,4 @@
+sent A 0x0800154cb8c0fb6fbb968907ffcbe1d115197442fd7824df7cb98f664d716d79
+check 1: A is pending; B spends A's output: true; level ok; findings ["info:input_pending"]
+check 2: A is pending; B spends A's output: true; level ok; findings ["info:input_pending"]
+check 3: A is pending; B spends A's output: true; level ok; findings ["info:input_pending"]
