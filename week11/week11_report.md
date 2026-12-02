@@ -1,7 +1,7 @@
 # CKB Weekly Report - Week 11
 
 **Reporting period:** 26 November - 2 December 2026  
-**Publication date:** _(to be filled in)_  
+**Publication date:** 1/11/2026
 **Participant:** Tran Huy Hiep  
 
 ---
