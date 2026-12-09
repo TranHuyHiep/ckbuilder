@@ -1,0 +1,8 @@
+## test/walletParams.test.ts with web/params.ts broken on purpose (isLocal forced to true), then restored: 9/9 pass again
+## Mutation: isLocal always true
+     × public site: plain visit is testnet without a URL key 16ms
+     × public site: ?network=mainnet is ignored 3ms
+     × public site: ?key= is ignored, even well formed 1ms
+     × a host that only contains 'localhost' is not local 1ms
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 4 ⎯⎯⎯⎯⎯⎯⎯
+      Tests  4 failed | 5 passed (9)

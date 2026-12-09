@@ -1,0 +1,28 @@
+## Published demo wallet, checked from outside after the 9 Dec update (headless Chromium, nothing signed)
+## URL: https://ckb.75-119-138-128.sslip.io/
+network label: testnet
+address: ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsqg78wenduhrc0zaj5tfq9lw2ldqy5k74rcru9haf
+balance: 0 CKB
+PASS  plain visit is testnet
+PASS  reload keeps the same address
+unfunded review: Could not build the transaction: Insufficient CKB, need 70 extra CKB
+PASS  unfunded wallet gets an error, not a review window
+log line: Could not build the transaction: Unknown address format <img src=x id=injected onerror="window.__pwned=1">
+PASS  HTML in an error message is escaped
+PASS  no console or CSP errors on the plain visit
+address of the key in the URL: ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsqf58jnu5r2kaecdy74k07azfptxt2kse3qmrzlty
+address the page uses: ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsqtkur2xfv6tfn4dgp2tpkmsnqpvf5k76wg9r8xzu
+PASS  ?network=mainnet ignored (label testnet, no mainnet banner)
+PASS  ?key= ignored (page did not load the key from the URL)
+PASS  no horizontal scroll on a 390 px wide screen  (overflow 0px)
+
+8/8 checks passed
+
+## Response headers of the page (curl -I)
+HTTP/2 200 
+cache-control: no-cache
+content-security-policy: default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src https: wss:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+strict-transport-security: max-age=31536000
+x-content-type-options: nosniff
+x-frame-options: DENY
+favicon.ico status before the fix: 404 (browser console error); after: the page declares an inline data: icon, so the browser no longer asks for /favicon.ico

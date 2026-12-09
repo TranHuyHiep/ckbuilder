@@ -1,0 +1,69 @@
+## node scripts/browser-record.mjs <demo key> ../wallet   -> wallet/wallet_flow.webm (9 Dec 2026, testnet)
+## Review texts as shown in the video, then the activity log after the one signed payment
+wallet address: ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsqfw5gkmlwel57mvec4zfgd5ux5jjk53y0supzha8
+
+=== new address, cancelled
+🟡 Review before signing
+
+What this transaction does
+Type: CKB transfer
+You pay 100.0000928 CKB in total, of which 0.0000928 CKB is the network fee.
+→ ckt1qzda…3fd6tc gets +100 CKB
+
+Contracts
+• lock 0x9bd7…cce8: Secp256k1Blake160 (official), code is fixed
+
+Findings
+🟡 100 CKB goes to ckt1qzda0c…3fd6tc, which has no transaction history on chain. Check the address: a typo would lose the funds.
+
+Facts computed from chain data, not advice. Your wallet signs; this tool never sees keys.
+
+=== burned address, cancelled
+🔴 Do not sign unless you understand the red items
+
+What this transaction does
+Type: CKB transfer
+You pay 70.0000928 CKB in total, of which 0.0000928 CKB is the network fee.
+→ ckt1qzda…6f4m0q gets +70 CKB
+
+Contracts
+• lock 0x9bd7…cce8: Secp256k1Blake160 (official), code is fixed
+
+Findings
+🔴 70 CKB goes to a burned lock; it can never be spent.
+
+Facts computed from chain data, not advice. Your wallet signs; this tool never sees keys.
+
+=== high fee in Vietnamese, cancelled
+🟡 Hãy xem kỹ trước khi ký
+
+Giao dịch này làm gì
+Loại: Chuyển CKB
+Bạn trả tổng cộng 70.0232 CKB, trong đó 0.0232 CKB là phí mạng.
+→ ckt1qzda…m24ry7 nhận +70 CKB
+
+Hợp đồng (script)
+• lock 0x9bd7…cce8: Secp256k1Blake160 (chính thức), code cố định
+
+Phát hiện
+🟡 Phí là 0.0232 CKB, cao hơn thường lệ.
+
+Dữ kiện tính từ dữ liệu on-chain, không phải lời khuyên. Ví của bạn ký; công cụ này không bao giờ thấy khóa.
+
+=== normal payment, signed
+🟢 No problems found
+
+What this transaction does
+Type: CKB transfer
+You pay 70.0000928 CKB in total, of which 0.0000928 CKB is the network fee.
+→ ckt1qzda…m24ry7 gets +70 CKB
+
+Contracts
+• lock 0x9bd7…cce8: Secp256k1Blake160 (official), code is fixed
+
+Facts computed from chain data, not advice. Your wallet signs; this tool never sees keys.
+
+=== activity log after signing
+Signed and sent: 0xadc7a43dfaafe18560caf59ad9851ec445644db0cf2c01a5dee5e5c85e3f10be
+
+video: /root/ckb/ckbuilder/week12/wallet/wallet_flow.webm

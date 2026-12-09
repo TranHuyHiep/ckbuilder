@@ -1,0 +1,17 @@
+## npx vitest run && npm run typecheck (9 Dec 2026, Node 22)
+
+ RUN  v5.0.5 /root/ckb/ckb-analyst
+
+
+ Test Files  19 passed (19)
+      Tests  519 passed (519)
+   Start at  19:19:44
+   Duration  3.74s (import 73%, tests 19%, transform 7%, worker 1%)
+
+    Isolate  19 workers spawned · ~273ms startup each (spawn + environment, per file)
+             at least ~468ms faster with isolate: false — reuses workers across files instead of one per file
+
+
+> ckb-analyst@0.1.0 typecheck
+> tsc --noEmit
+
