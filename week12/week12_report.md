@@ -69,20 +69,3 @@ In week 11 the demo wallet ran only on my server's `localhost`, so nobody else c
 | The RPC counter showed 0 requests | CCC's public client talks over a WebSocket, not HTTP. Counted WebSocket frames instead |
 | A public page cannot be tested with a funded key (`?key=` is ignored there, on purpose) | Public checks cover everything up to building a transaction; the signing path is shown on the local copy, which runs the same files |
 | Showing the latest version right after an update | Caddy sends `Cache-Control: no-cache`; I compared the SHA-256 of the built and the published files |
-
----
-
-## 5. Limits and Next Steps
-
-- **Send the link to Neon** and ask one or two people to try it from their own phones; note where they get stuck (most likely the faucet step).
-- Re-take the JoyID new-address screenshots after the pending-input fix, with my passkey on a real device.
-- Try a second wallet behind the same explanation gate, and open the page in Firefox and Safari.
-- Measure the review time from Vietnam, not only from the server.
-- The public page has no usage numbers by design (no tracking). If I need them, count page loads in the Caddy log, not in the page.
-- Not done: native speaker review (zh, vi), fallback RPC, down-alert, backups, address labels, the LLM eval (needs a key).
-
----
-
-## 6. Reflection
-
-Publishing looked like copying two files, but it changed what the page must defend against: the URL now comes from strangers, and the page must not trust it. Most of the week went into checking the public copy from the outside, and the only bug found (the 404) came from reading the console, not from looking at the page. The review time was better than I feared, so I measured instead of building a cache I did not need. The page is still a demonstration of the explanation on testnet; I will call it that, and not a safe wallet.
