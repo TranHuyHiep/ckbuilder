@@ -1,0 +1,13 @@
+## node scripts/browser-latency.mjs <demo key> 5   (local page, testnet public RPC, headless Chromium on the server, 9 Dec 2026)
+## The time includes building the transaction (inputs, fee) and the explanation; RPC calls = WebSocket JSON-RPC frames sent during one review
+balance: 9789.99962 CKB
+
+5 rounds, every review cancelled. Time = click on "Review and send" until the review window is visible.
+scenario       first   median  p90(max of 5)  RPC calls per review
+normal          3711ms   1460ms   3711ms   8,5,5,5,5
+new_address     1397ms   1438ms   1650ms   6,6,6,6,6
+burned          1381ms   1381ms   1516ms   5,5,5,5,5
+high_fee         880ms    961ms   1303ms   4,4,4,4,4
+
+raw ms: {"normal":[3711,1384,1455,1472,1460],"new_address":[1397,1439,1650,1375,1438],"burned":[1381,1417,1516,1370,1369],"high_fee":[880,893,1303,977,961]}
+cancelled log lines: 20 of 20; sent lines: 0

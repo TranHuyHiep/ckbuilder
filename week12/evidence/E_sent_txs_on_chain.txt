@@ -1,0 +1,27 @@
+## Two payments signed in the demo wallet on 9 Dec 2026, read back with /tx <hash> <address> through the bot handler
+
+### 0x02ac51607b8b8eb8e1dff113464a74653f5dea117a55a9b46326071fd09073fe
+Transaction 0x02ac5160…d09073fe
+Type: CKB transfer
+Status: committed · block 23333083 · 2026-12-09T18:17:28.789Z
+Fee: 0.0000928 CKB
+
+Your view (ckt1qzda…upzha8)
+You pay 70.0000928 CKB in total, of which 0.0000928 CKB is the network fee.
+
+Balance changes (2 parties)
+• ckt1qzda…upzha8 (Secp256k1Blake160): -70.0000928 CKB
+• ckt1qzda…m24ry7 (Secp256k1Blake160): +70 CKB
+
+### 0xadc7a43dfaafe18560caf59ad9851ec445644db0cf2c01a5dee5e5c85e3f10be
+Transaction 0xadc7a43d…5e3f10be
+Type: CKB transfer
+Status: committed · block 23333092 · 2026-12-09T18:18:54.932Z
+Fee: 0.0000928 CKB
+
+Your view (ckt1qzda…upzha8)
+You pay 70.0000928 CKB in total, of which 0.0000928 CKB is the network fee.
+
+Balance changes (2 parties)
+• ckt1qzda…upzha8 (Secp256k1Blake160): -70.0000928 CKB
+• ckt1qzda…m24ry7 (Secp256k1Blake160): +70 CKB
